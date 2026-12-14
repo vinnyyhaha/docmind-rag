@@ -1,0 +1,152 @@
+[
+ {
+  "question": "What minimum attendance do I need to write the final exam?",
+  "answer_contains": "75 percent",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What happens if my attendance drops under 65%?",
+  "answer_contains": "detained",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How soon must I submit a medical certificate?",
+  "answer_contains": "within 7 days of returning",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How many marks are given for internal assessment?",
+  "answer_contains": "40 marks for internal assessment",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What is the passing mark in the end-semester exam?",
+  "answer_contains": "24 marks out of 60",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How much does it cost to get my paper re-evaluated?",
+  "answer_contains": "500 rupees per paper",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What time does the library close on weekdays?",
+  "answer_contains": "8 am to 10 pm",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How many books can I borrow at once?",
+  "answer_contains": "up to 4 books",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What is the fine for returning a book late?",
+  "answer_contains": "5 rupees per book per day",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "When do the hostel gates close at night?",
+  "answer_contains": "9:30 pm",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "Can I keep a kettle in my hostel room?",
+  "answer_contains": "kettles are not allowed",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What CGPA do I need for the merit scholarship?",
+  "answer_contains": "CGPA of 9.0 or above",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What is the family income limit for the need-based scholarship?",
+  "answer_contains": "below 3 lakh rupees",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "Can I do an internship instead of electives in my final year?",
+  "answer_contains": "in place of two elective courses",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "After accepting a placement offer, can I apply to more companies?",
+  "answer_contains": "at least 50 percent higher",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What CGPA is required to register for placements?",
+  "answer_contains": "CGPA of 6.5 or above",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How long can I book the GPU lab for?",
+  "answer_contains": "3-hour slots",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How many devices can I connect to campus Wi-Fi?",
+  "answer_contains": "up to 3 devices",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "What plagiarism score gets an assignment a zero?",
+  "answer_contains": "above 20 percent",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "When does the grievance committee meet?",
+  "answer_contains": "first Monday of every month",
+  "type": "keyword-overlap"
+ },
+ {
+  "question": "How late can I come back to my dorm at night?",
+  "answer_contains": "9:30 pm",
+  "type": "paraphrase"
+ },
+ {
+  "question": "How late can I return to the hostel?",
+  "answer_contains": "9:30 pm",
+  "type": "paraphrase"
+ },
+ {
+  "question": "Is there a penalty for copying someone else's assignment?",
+  "answer_contains": "above 20 percent",
+  "type": "paraphrase"
+ },
+ {
+  "question": "What happens if I cheat in an exam?",
+  "answer_contains": "unfair means",
+  "type": "paraphrase"
+ },
+ {
+  "question": "Can friends visit me where I live on campus?",
+  "answer_contains": "common lounge",
+  "type": "paraphrase"
+ },
+ {
+  "question": "Is the library open on Sunday?",
+  "answer_contains": "closed on Sundays",
+  "type": "paraphrase"
+ },
+ {
+  "question": "Who do I complain to if my teacher doesn't fix a marks problem?",
+  "answer_contains": "Student Grievance Committee",
+  "type": "paraphrase"
+ },
+ {
+  "question": "Do I get free fees if my parents earn very little?",
+  "answer_contains": "covers the full tuition fee",
+  "type": "paraphrase"
+ },
+ {
+  "question": "How much online storage space do students get?",
+  "answer_contains": "50 GB",
+  "type": "paraphrase"
+ },
+ {
+  "question": "Can I get two scholarships together?",
+  "answer_contains": "only one institute scholarship",
+  "type": "paraphrase"
+ }
+]

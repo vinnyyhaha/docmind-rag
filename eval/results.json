@@ -1,0 +1,53 @@
+{
+  "keyword": {
+    "all": {
+      "hit@1": 0.9,
+      "hit@4": 0.9,
+      "mrr": 0.9
+    },
+    "keyword-overlap": {
+      "hit@1": 1.0,
+      "hit@4": 1.0,
+      "mrr": 1.0
+    },
+    "paraphrase": {
+      "hit@1": 0.7,
+      "hit@4": 0.7,
+      "mrr": 0.7
+    }
+  },
+  "dense": {
+    "all": {
+      "hit@1": 0.967,
+      "hit@4": 1.0,
+      "mrr": 0.978
+    },
+    "keyword-overlap": {
+      "hit@1": 1.0,
+      "hit@4": 1.0,
+      "mrr": 1.0
+    },
+    "paraphrase": {
+      "hit@1": 0.9,
+      "hit@4": 1.0,
+      "mrr": 0.933
+    }
+  },
+  "hybrid": {
+    "all": {
+      "hit@1": 0.933,
+      "hit@4": 1.0,
+      "mrr": 0.967
+    },
+    "keyword-overlap": {
+      "hit@1": 1.0,
+      "hit@4": 1.0,
+      "mrr": 1.0
+    },
+    "paraphrase": {
+      "hit@1": 0.8,
+      "hit@4": 1.0,
+      "mrr": 0.9
+    }
+  }
+}
