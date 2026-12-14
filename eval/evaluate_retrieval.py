@@ -12,8 +12,11 @@ Questions are of two types:
 Run: python -m eval.evaluate_retrieval
 """
 import json
+import sys
 import tempfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # also works as: python eval/evaluate_retrieval.py
 
 from rag.config import Settings
 from rag.pipeline import RAGPipeline

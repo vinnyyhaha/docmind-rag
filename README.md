@@ -1,5 +1,7 @@
 # DocMind: chat with your documents (RAG)
 
+**▶ Live demo:** https://huggingface.co/spaces/vinnyyhaha/docmind (try the sample handbook or upload your own PDF)
+
 Upload PDFs or text files and ask questions about them. DocMind finds the relevant passages and has an LLM answer **only from those passages**, citing the file and page of every fact. If the answer isn't in the documents, it says so instead of guessing.
 
 **Stack:** Python · Sentence-Transformers · FAISS · BM25 · OpenAI-compatible LLM API (Gemini / Groq / OpenAI / Ollama) · FastAPI · Streamlit · Docker · pytest
